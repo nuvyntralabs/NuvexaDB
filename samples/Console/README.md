@@ -1,6 +1,6 @@
 # Console sample
 
-Complete .NET integration tour (`net10.0`): package/project reference, create an encrypted `.nvx`, create a `users` collection, CRUD, and complex NQL plus fluent filters. Shared source: [../Shared/SampleTour.cs](../Shared/SampleTour.cs).
+Complete .NET integration tour (`net10.0, net11.0`): package/project reference, create an encrypted `.nvx`, create a `users` collection, CRUD, and complex NQL plus fluent filters. Shared source: [../Shared/SampleTour.cs](../Shared/SampleTour.cs).
 
 ## Integration
 

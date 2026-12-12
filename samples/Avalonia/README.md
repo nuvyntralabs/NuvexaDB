@@ -1,6 +1,6 @@
 # Avalonia sample
 
-Desktop window (`net10.0`) on Windows, macOS, and Linux. **Run integration tour** executes [../Shared/SampleTour.cs](../Shared/SampleTour.cs): package/project reference, encrypted create, `users` collection, CRUD, complex NQL, fluent find, fail-closed open.
+Desktop window (`net10.0, net11.0`) on Windows, macOS, and Linux. **Run integration tour** executes [../Shared/SampleTour.cs](../Shared/SampleTour.cs): package/project reference, encrypted create, `users` collection, CRUD, complex NQL, fluent find, fail-closed open.
 
 ## Integration
 

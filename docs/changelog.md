@@ -1,5 +1,10 @@
 # NuvexaDB change log
 
+## 1.0.8
+
+- Adds net11.0 alongside net8.0, net9.0, and net10.0.
+
+
 Working-tree notes for unreleased work. Publishing still happens only through CI.
 
 ## 1.0.7 — 20 September 2026

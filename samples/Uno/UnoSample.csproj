@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-    <TargetFramework>net10.0-desktop</TargetFramework>
+    <TargetFramework>net11.0-desktop</TargetFramework>
     <UnoSingleProject>true</UnoSingleProject>
     <IsPackable>false</IsPackable>
     <RootNamespace>NuvexaDB.Samples.Uno</RootNamespace>

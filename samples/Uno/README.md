@@ -1,6 +1,6 @@
 # Uno Platform sample
 
-Desktop head (`net10.0-desktop`). WASM is not a target — the engine needs a real filesystem. **Run integration tour** runs [../Shared/SampleTour.cs](../Shared/SampleTour.cs): create encrypted DB, create `users`, CRUD, complex NQL, fluent find, fail-closed open.
+Desktop head (`net10.0-desktop, net11.0-desktop`). WASM is not a target — the engine needs a real filesystem. **Run integration tour** runs [../Shared/SampleTour.cs](../Shared/SampleTour.cs): create encrypted DB, create `users`, CRUD, complex NQL, fluent find, fail-closed open.
 
 ## Integration
 

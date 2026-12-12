@@ -17,7 +17,7 @@ Ignore `NuvexaDB-Native-*.zip` for a C# app. Those are for Java, Python, Node, G
 ## 2. Empty project
 
 ```bash
-dotnet new console -n Acme.Store -f net10.0
+dotnet new console -n Acme.Store -f net11.0
 cd Acme.Store
 ```
 

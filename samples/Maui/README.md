@@ -39,9 +39,9 @@ var adults = await db.GetCollection<Person>("users").ToListAsync(p => p.Age >= 2
 ```
 
 ```bash
-dotnet run --project samples/Maui/MauiSample.sln -f net10.0-maccatalyst
-dotnet run --project samples/Maui/MauiSample.sln -f net10.0-android
-dotnet run --project samples/Maui/MauiSample.sln -f net10.0-ios
+dotnet run --project samples/Maui/MauiSample.sln -f net11.0-maccatalyst
+dotnet run --project samples/Maui/MauiSample.sln -f net11.0-android
+dotnet run --project samples/Maui/MauiSample.sln -f net11.0-ios
 ```
 
 On Windows add `-f net10.0-windows10.0.19041.0`.

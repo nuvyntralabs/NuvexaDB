@@ -1,6 +1,6 @@
 # WPF sample
 
-Windows-only (`net10.0-windows10.0.17763.0`). **Run integration tour** runs [../Shared/SampleTour.cs](../Shared/SampleTour.cs): create encrypted DB, create `users`, CRUD, complex NQL, fluent find, fail-closed open.
+Windows-only (`net10.0-windows10.0.17763.0, net11.0-windows10.0.17763.0`). **Run integration tour** runs [../Shared/SampleTour.cs](../Shared/SampleTour.cs): create encrypted DB, create `users`, CRUD, complex NQL, fluent find, fail-closed open.
 
 ## Integration
 

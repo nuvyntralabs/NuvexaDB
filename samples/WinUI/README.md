@@ -1,6 +1,6 @@
 # WinUI 3 sample
 
-Unpackaged WinUI 3 (`net10.0-windows10.0.19041.0`). **Run integration tour** runs [../Shared/SampleTour.cs](../Shared/SampleTour.cs): create encrypted DB, create `users`, CRUD, complex NQL, fluent find, fail-closed open.
+Unpackaged WinUI 3 (`net10.0-windows10.0.19041.0, net11.0-windows10.0.19041.0`). **Run integration tour** runs [../Shared/SampleTour.cs](../Shared/SampleTour.cs): create encrypted DB, create `users`, CRUD, complex NQL, fluent find, fail-closed open.
 
 ## Integration
 

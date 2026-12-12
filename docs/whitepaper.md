@@ -431,7 +431,7 @@ A Kotlin host on Apple Silicon must not load the Intel dylib. That is why CI **d
 | `linux-x64` | Native ABI, `.deb` + `.rpm`, JVM / Python / Node / Go / C++ / Flutter / RN JS | Linux desktop / CI / servers. |
 | `linux-arm64` | Native ABI, `.deb` (`arm64`) + `.rpm` (`aarch64`) | Raspberry Pi / ARM servers. Built and tested on `ubuntu-24.04-arm`. |
 | `linux-bionic-arm64` | `NuvexaDB-Native-android-arm64` | Android JNI. Native AOT **cannot** target `android-arm64`. Bionic is the libc Android actually loads. NDK on `PATH`. |
-| `ios-arm64` + `iossimulator-arm64` | `NuvexaDB-Native-iOS` (`Nuvexa.xcframework`) | Stay on `net10.0` and set `PublishAotUsingRuntimePack`. Do not retarget to `net10.0-ios`. Device + simulator shared libs are packed with `xcodebuild -create-xcframework`. |
+| `ios-arm64` + `iossimulator-arm64` | `NuvexaDB-Native-iOS` (`Nuvexa.xcframework`) | Stay on `net11.0` and set `PublishAotUsingRuntimePack`. Do not retarget to `net11.0-ios`. Device + simulator shared libs are packed with `xcodebuild -create-xcframework`. |
 
 Desktop and server RIDs ship from native CI runners that can link and test that ABI. Mobile follows the ABI the OS can actually load.
 

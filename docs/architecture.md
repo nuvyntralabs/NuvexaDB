@@ -98,7 +98,7 @@ flowchart TB
 | Embed the full .NET runtime | Larger, slower start, harder to ship as an AAR / xcframework. |
 | **Native AOT shared library** | One compile per RID. C symbols. In-process. Same fail-closed rules. |
 
-`PublishAot=true` and `NativeLib=Shared` produce `nuvexa.dylib` / `libnuvexa.so` / `nuvexa.dll`. Android JNI uses the Bionic RID `linux-bionic-arm64` (not `android-arm64`). iOS stays on `net10.0` with `PublishAotUsingRuntimePack=true` and a shared dylib wrapped as `Nuvexa.xcframework` (`ios-arm64` + `iossimulator-arm64`). Do not retarget the Native project to `net10.0-ios` (that restore path hits `NETSDK1203`).
+`PublishAot=true` and `NativeLib=Shared` produce `nuvexa.dylib` / `libnuvexa.so` / `nuvexa.dll`. Android JNI uses the Bionic RID `linux-bionic-arm64` (not `android-arm64`). iOS stays on `net11.0` with `PublishAotUsingRuntimePack=true` and a shared dylib wrapped as `Nuvexa.xcframework` (`ios-arm64` + `iossimulator-arm64`). Do not retarget the Native project to `net11.0-ios` (that restore path hits `NETSDK1203`).
 
 The engine uses `System.Text.Json`. The native project sets `JsonSerializerIsReflectionEnabledByDefault` so NQL and index JSON keep working after trim. Do not turn that off.
 
